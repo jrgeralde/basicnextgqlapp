@@ -1,0 +1,39 @@
+# ==========================
+# Database (PostgreSQL)
+# ==========================
+DB_HOST=localhost
+DB_PORT=5432
+DB_USER=postgres
+DB_PASSWORD=postgres
+DB_NAME=reactdb
+
+# Full connection string (used by Better Auth or pg directly)
+DATABASE_URL=postgresql://postgres:postgres@localhost:5432/reactdb
+
+# ==========================
+# Better Auth Configuration
+# ==========================
+# Secret used to sign and verify tokens (keep this long & random)
+BETTER_AUTH_SECRET=NzhkM2Y5ZTJmYjYwM2M0YmU4YjA1ODcyM2M1YjY5NDA3ZDAyM2M1ZTg5M2Y0YjU2YmU4YjA1ODcyM2M1YjY5NDA3ZDAyM2M1ZTg5M2Y0YjU2
+
+# URL of your Next.js app (for redirecting, callback, etc.)
+BETTER_AUTH_URL=http://localhost:3000
+NEXT_PUBLIC_APP_URL=http://localhost:3000
+
+# Name of the cookie storing the session token
+COOKIE_NAME=auth_token
+
+# Session timeout in seconds (2 hours = 7200 seconds)
+SESSION_TIMEOUT_VALUE=7200
+
+# ==========================
+# GraphQL Configuration
+# ==========================
+# API route for GraphQL endpoint
+GRAPHQL_ENDPOINT=/api/graphql
+
+# ==========================
+# App Environment
+# ==========================
+#NODE_ENV=development
+#PORT=3000

@@ -1,0 +1,39 @@
+npm install next react react-dom
+npm install graphql @apollo/server graphql-tag
+npm install pg
+npm install better-auth
+npm install bcrypt
+npm install cookie
+
+#dev dependencies styling:
+
+npm install -D typescript @types/react @types/node @types/cookie
+# TypeScript support
+npm install -D typescript @types/react @types/node @types/cookie 
+npm install -D @types/bcrypt @types/uuid @types/lucide-react
+
+# TailwindCSS for styling
+npm install -D tailwindcss postcss autoprefixer
+
+# Linting
+npm install -D eslint eslint-config-next
+
+
+################################
+npm install -D tailwindcss postcss autoprefixer
+npm install -D eslint eslint-config-next
+
+#useful optional packages
+npm install uuid
+npm install -D @types/uuid
+
+# lucide Icons
+npm install lucide-react
+
+#Optional Typescript
+npm install -D @types/lucide-react
+
+
+
+
+
